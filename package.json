@@ -1,0 +1,16 @@
+{
+  "name": "embed-builder-bot",
+  "version": "1.0.0",
+  "description": "Discord embed builder bot: create and post rich embeds from a modal form.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
