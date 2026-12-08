@@ -2,7 +2,7 @@
 
 > /embed opens a modal form for the title, description, color, image and footer, then posts the finished embed in the channel you pick. Great for rules, announcements and welcome messages with no code. It validates the color and URL, checks your permissions and the bot's, and mentions inside the embed never ping.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/embed-builder-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/embed_builder_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/embed-builder-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/embed_builder_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -44,6 +44,6 @@ node index.js
 الأمر /embed يفتح نموذج (Modal) تكتب فيه العنوان والوصف واللون والصورة والتذييل، والبوت ينشر الـ Embed الجاهز بالروم اللي تختاره. مناسب للقوانين والإعلانات والترحيب بدون كتابة كود. يتحقق من اللون والرابط، ويفحص صلاحياتك وصلاحيات البوت، والمنشن داخل الـ Embed ما يرسل تنبيه.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/embed-builder-bot/releases)
